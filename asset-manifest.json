@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/product-card-app/static/css/main.a84ae9d0.css",
+    "main.js": "/product-card-app/static/js/main.ba2ed1ef.js",
+    "index.html": "/product-card-app/index.html",
+    "main.a84ae9d0.css.map": "/product-card-app/static/css/main.a84ae9d0.css.map",
+    "main.ba2ed1ef.js.map": "/product-card-app/static/js/main.ba2ed1ef.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a84ae9d0.css",
+    "static/js/main.ba2ed1ef.js"
+  ]
+}
